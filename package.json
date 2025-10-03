@@ -1,0 +1,23 @@
+{
+  "name": "llm-tps-visualizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser-based tool to visualize text generation at different tokens/sec",
+  "scripts": {
+    "build": "tsc",
+    "start": "node server.js",
+    "dev": "npm run build && node server.js"
+  },
+  "keywords": [
+    "llm",
+    "tokens",
+    "visualizer",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
+
